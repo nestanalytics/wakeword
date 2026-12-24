@@ -61,6 +61,15 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
 
 .card h2:first-child { margin-top: 0; }
 
+/* The launch video, beside the list where there's room and above it on a phone. */
+.show { margin: 28px 0 24px; }
+.show video { display: block; width: 100%; max-width: 320px; height: auto; margin: 0 auto 24px; border-radius: 22px; background: var(--rule); box-shadow: 0 1px 3px rgba(30, 36, 51, 0.08); }
+.show .card { margin: 0; }
+@media (min-width: 680px) {
+  .show { display: grid; grid-template-columns: 290px 1fr; gap: 24px; align-items: center; }
+  .show video { margin: 0; }
+}
+
 ul { padding-left: 22px; }
 li { margin: 6px 0; }
 
