@@ -70,6 +70,11 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
   .show video { margin: 0; }
 }
 
+/* The guide videos, side by side on every screen. */
+.guides { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 28px; }
+.guides video { display: block; width: 100%; height: auto; border-radius: 22px; background: var(--rule); box-shadow: 0 1px 3px rgba(30, 36, 51, 0.08); }
+@media (min-width: 680px) { .guides { gap: 24px; } }
+
 ul { padding-left: 22px; }
 li { margin: 6px 0; }
 
