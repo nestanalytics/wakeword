@@ -102,4 +102,7 @@ footer {
   font-size: 15px;
 }
 
-footer a { margin-right: 14px; }
+/* The links, then who owns WakeWord: beside them where there's room, under them on a phone. */
+footer:has(nav) { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; }
+footer p { margin: 0; }
+footer nav a, footer > a { margin-right: 14px; }
