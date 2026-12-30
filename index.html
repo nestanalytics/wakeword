@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/newsreader-500.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="img/alarm.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <header class="hero">
@@ -43,25 +43,22 @@
   </header>
 
   <main>
-    <section class="days">
-      <h2>Three days a verse</h2>
+    <section class="days" id="days">
+      <div class="title">
+        <h2>Three days a verse</h2>
+        <button class="pause" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M8.5 6.5v11M15.5 6.5v11"/><path class="play" d="M9 6.2v11.6L18.2 12z"/></svg></button>
+      </div>
+      <div class="track">
       <ol>
-        <li id="try">
-          <div class="day"><img src="img/day-1.svg" width="120" height="76" alt=""><h3>Day one<span>Fill the gaps</span></h3></div>
-          <div>
-            <p class="verse" aria-live="polite">For God so loved the <span class="gap" data-word="world" style="min-width: 2.7em"></span> that He <span class="gap" data-word="gave" style="min-width: 2.3em"></span> His one and only Son, that everyone who <span class="gap" data-word="believes" style="min-width: 3.9em"></span> in Him shall not perish but have <span class="gap" data-word="eternal" style="min-width: 3.5em"></span> life.</p>
-            <div class="chips"><button type="button">gave</button><button type="button">river</button><button type="button">eternal</button><button type="button">world</button><button type="button">refuge</button><button type="button">believes</button></div>
-          </div>
-        </li>
-        <li>
-          <div class="day"><img src="img/day-2.svg" width="120" height="76" alt=""><h3>Day two<span>First letters</span></h3></div>
-          <p class="verse" role="img" aria-label="The same verse, with only the first letter of each word"><u><b>F</b><i style="width: 0.7em"></i></u> <u><b>G</b><i style="width: 0.7em"></i></u> <u><b>s</b><i style="width: 0.4em"></i></u> <u><b>l</b><i style="width: 1.4em"></i></u> <u><b>t</b><i style="width: 0.7em"></i></u> <u><b>w</b><i style="width: 1.4em"></i></u> <u><b>t</b><i style="width: 1.1em"></i></u> <u><b>H</b><i style="width: 0.4em"></i></u> <u><b>g</b><i style="width: 1.1em"></i></u> <u><b>H</b><i style="width: 0.7em"></i></u> <u><b>o</b><i style="width: 0.7em"></i></u> <u><b>a</b><i style="width: 0.7em"></i></u> <u><b>o</b><i style="width: 1.1em"></i></u> <u><b>S</b><i style="width: 0.7em"></i>,</u> <u><b>t</b><i style="width: 1.1em"></i></u> <u><b>e</b><i style="width: 2.5em"></i></u> <u><b>w</b><i style="width: 0.7em"></i></u> <u><b>b</b><i style="width: 2.5em"></i></u> <u><b>i</b><i style="width: 0.4em"></i></u> <u><b>H</b><i style="width: 0.7em"></i></u> <u><b>s</b><i style="width: 1.4em"></i></u> <u><b>n</b><i style="width: 0.7em"></i></u> <u><b>p</b><i style="width: 1.8em"></i></u> <u><b>b</b><i style="width: 0.7em"></i></u> <u><b>h</b><i style="width: 1.1em"></i></u> <u><b>e</b><i style="width: 2.2em"></i></u> <u><b>l</b><i style="width: 1.1em"></i>.</u></p>
-        </li>
-        <li>
-          <div class="day"><img src="img/day-3.svg" width="120" height="76" alt=""><h3>Day three<span>From memory</span></h3></div>
-          <p class="verse" role="img" aria-label="The same verse, with every word hidden"><i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 0.9em"></i> <i style="width: 2.2em"></i> <i style="width: 1.3em"></i> <i style="width: 2.2em"></i> <i style="width: 1.8em"></i> <i style="width: 0.9em"></i> <i style="width: 1.8em"></i> <i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 3.5em"></i> <i style="width: 1.3em"></i> <i style="width: 3.5em"></i> <i style="width: 0.9em"></i> <i style="width: 1.3em"></i> <i style="width: 2.2em"></i> <i style="width: 1.3em"></i> <i style="width: 2.6em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 3.1em"></i> <i style="width: 1.8em"></i></p>
-        </li>
+        <li><svg class="arc" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60A150 60 0 0 1 300 60"/></svg><button type="button">Day one<span>Fill the gaps</span></button></li>
+        <li><svg class="arc" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60A150 60 0 0 1 300 60"/></svg><button type="button">Day two<span>First letters</span></button></li>
+        <li><svg class="arc" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60A150 60 0 0 1 300 60"/></svg><button type="button">Day three<span>From memory</span></button></li>
       </ol>
+      <div class="sky" aria-hidden="true"><i class="orb"></i></div>
+      </div>
+      <p class="verse">For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.</p>
+      <div class="tray" aria-hidden="true"></div>
+      <i class="finger" aria-hidden="true"></i>
     </section>
 
     <section class="times">
@@ -202,32 +199,6 @@
     </nav>
   </footer>
 
-  <script>
-    // Day one: tap the words to fill the gaps, in order.
-    const day = document.getElementById('try');
-    const gaps = [...day.querySelectorAll('.gap')];
-    const next = () => {
-      const gap = gaps.find((g) => !g.textContent);
-      gaps.forEach((g) => g.classList.toggle('next', g === gap));
-      day.classList.toggle('done', !gap);
-      return gap;
-    };
-    day.querySelectorAll('.chips button').forEach((chip) => {
-      chip.onclick = () => {
-        const gap = next();
-        if (!gap) return;
-        if (chip.textContent === gap.dataset.word) {
-          gap.textContent = gap.dataset.word;
-          chip.disabled = true;
-          next();
-        } else {
-          chip.classList.remove('no');
-          void chip.offsetWidth; // so the shake can start again
-          chip.classList.add('no');
-        }
-      };
-    });
-    next();
-  </script>
+  <script src="days.js?v=1"></script>
 </body>
 </html>
