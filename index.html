@@ -5,60 +5,229 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WakeWord: memorise the Bible</title>
   <meta name="description" content="WakeWord helps you memorise Bible verses, one small step a day. Set an alarm for any time, and it brings the verse you're learning.">
+  <link rel="canonical" href="https://wakeword.nestanalytics.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WakeWord">
+  <meta property="og:title" content="WakeWord: memorise the Bible">
+  <meta property="og:description" content="WakeWord helps you memorise Bible verses, one small step a day. Set an alarm for any time, and it brings the verse you're learning.">
+  <meta property="og:url" content="https://wakeword.nestanalytics.org/">
+  <meta property="og:image" content="https://wakeword.nestanalytics.org/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WakeWord: memorise the Bible, one small step a day">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#dce6f7">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/newsreader-500.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="img/alarm.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <main>
-    <header>
+  <header class="hero">
+    <img class="sky" src="img/hero-sky.svg" alt="">
+    <div class="sun"></div>
+    <img class="back" src="img/hero-back.svg" alt="">
+    <div class="phone"><img src="img/alarm.webp" width="720" height="1600" alt="A WakeWord alarm at 7:30 with the verse John 3:16 and the words Fill the gaps, day 1 of 3"></div>
+    <img class="front" src="img/hero-front.svg" alt="">
+    <nav class="bar">
       <a class="brand" href="index.html"><img src="icon.png" alt="">WakeWord</a>
-    </header>
-
-    <h1>Memorise the Bible</h1>
-    <p class="lead">WakeWord helps you memorise Bible verses, one small step a day. Set an alarm for any time, and it brings the verse you're learning.</p>
-
-    <div class="links">
-      <a class="button" href="https://play.google.com/store/apps/details?id=com.wakeword.app">Get it on Google Play</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="words">
+      <h1>Memorise the Bible, one small step a day.</h1>
+      <p>Each verse takes three days. Set an alarm for any time, and it brings the verse you're learning.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.wakeword.app"><img src="img/google-play.png" width="646" height="250" alt="Get it on Google Play"></a>
     </div>
+  </header>
 
-    <div class="show">
-      <video controls playsinline preload="none" poster="launch.jpg" width="720" height="1280" aria-label="WakeWord and how to install it">
-        <source src="launch.mp4" type="video/mp4">
-      </video>
-      <div class="card">
-        <ul>
-          <li>Three days a verse, from filling the gaps to saying it from memory.</li>
-          <li>An alarm for any time of day, that turns off when you take today's step.</li>
-          <li>Your week as rings, with streaks, badges and a look back at your year.</li>
-          <li>The whole Bible in six English translations, with nine reading plans.</li>
-          <li>Verses you've learned come back now and then, so they stay.</li>
-          <li>Works completely offline. No account, no ads, no tracking.</li>
-        </ul>
+  <main>
+    <section class="days">
+      <h2>Three days a verse</h2>
+      <ol>
+        <li id="try">
+          <div class="day"><img src="img/day-1.svg" width="120" height="76" alt=""><h3>Day one<span>Fill the gaps</span></h3></div>
+          <div>
+            <p class="verse" aria-live="polite">For God so loved the <span class="gap" data-word="world" style="min-width: 2.7em"></span> that He <span class="gap" data-word="gave" style="min-width: 2.3em"></span> His one and only Son, that everyone who <span class="gap" data-word="believes" style="min-width: 3.9em"></span> in Him shall not perish but have <span class="gap" data-word="eternal" style="min-width: 3.5em"></span> life.</p>
+            <div class="chips"><button type="button">gave</button><button type="button">river</button><button type="button">eternal</button><button type="button">world</button><button type="button">refuge</button><button type="button">believes</button></div>
+          </div>
+        </li>
+        <li>
+          <div class="day"><img src="img/day-2.svg" width="120" height="76" alt=""><h3>Day two<span>First letters</span></h3></div>
+          <p class="verse" role="img" aria-label="The same verse, with only the first letter of each word"><u><b>F</b><i style="width: 0.7em"></i></u> <u><b>G</b><i style="width: 0.7em"></i></u> <u><b>s</b><i style="width: 0.4em"></i></u> <u><b>l</b><i style="width: 1.4em"></i></u> <u><b>t</b><i style="width: 0.7em"></i></u> <u><b>w</b><i style="width: 1.4em"></i></u> <u><b>t</b><i style="width: 1.1em"></i></u> <u><b>H</b><i style="width: 0.4em"></i></u> <u><b>g</b><i style="width: 1.1em"></i></u> <u><b>H</b><i style="width: 0.7em"></i></u> <u><b>o</b><i style="width: 0.7em"></i></u> <u><b>a</b><i style="width: 0.7em"></i></u> <u><b>o</b><i style="width: 1.1em"></i></u> <u><b>S</b><i style="width: 0.7em"></i>,</u> <u><b>t</b><i style="width: 1.1em"></i></u> <u><b>e</b><i style="width: 2.5em"></i></u> <u><b>w</b><i style="width: 0.7em"></i></u> <u><b>b</b><i style="width: 2.5em"></i></u> <u><b>i</b><i style="width: 0.4em"></i></u> <u><b>H</b><i style="width: 0.7em"></i></u> <u><b>s</b><i style="width: 1.4em"></i></u> <u><b>n</b><i style="width: 0.7em"></i></u> <u><b>p</b><i style="width: 1.8em"></i></u> <u><b>b</b><i style="width: 0.7em"></i></u> <u><b>h</b><i style="width: 1.1em"></i></u> <u><b>e</b><i style="width: 2.2em"></i></u> <u><b>l</b><i style="width: 1.1em"></i>.</u></p>
+        </li>
+        <li>
+          <div class="day"><img src="img/day-3.svg" width="120" height="76" alt=""><h3>Day three<span>From memory</span></h3></div>
+          <p class="verse" role="img" aria-label="The same verse, with every word hidden"><i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 0.9em"></i> <i style="width: 2.2em"></i> <i style="width: 1.3em"></i> <i style="width: 2.2em"></i> <i style="width: 1.8em"></i> <i style="width: 0.9em"></i> <i style="width: 1.8em"></i> <i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 3.5em"></i> <i style="width: 1.3em"></i> <i style="width: 3.5em"></i> <i style="width: 0.9em"></i> <i style="width: 1.3em"></i> <i style="width: 2.2em"></i> <i style="width: 1.3em"></i> <i style="width: 2.6em"></i> <i style="width: 1.3em"></i> <i style="width: 1.8em"></i> <i style="width: 3.1em"></i> <i style="width: 1.8em"></i></p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="times">
+      <div class="head">
+        <h2>An alarm for any time</h2>
+        <p>It turns off when you take today's step. It rings on time, even on silent, and you can snooze it, skip a day or pause it while you're away.</p>
       </div>
-    </div>
+      <ul>
+        <li><img src="img/time-1.svg" width="400" height="720" loading="lazy" alt=""><p><b>6:30<small>AM</small></b>Getting up</p></li>
+        <li><img src="img/time-2.svg" width="400" height="720" loading="lazy" alt=""><p><b>1:00<small>PM</small></b>Lunch break</p></li>
+        <li><img src="img/time-3.svg" width="400" height="720" loading="lazy" alt=""><p><b>6:15<small>PM</small></b>After work</p></li>
+        <li><img src="img/time-4.svg" width="400" height="720" loading="lazy" alt=""><p><b>10:00<small>PM</small></b>Before bed</p></li>
+      </ul>
+    </section>
 
-    <h2>Guides</h2>
-    <div class="guides">
-      <video controls playsinline preload="none" poster="first-verse.jpg" width="720" height="1280" aria-label="How to learn your first verse">
-        <source src="first-verse.mp4" type="video/mp4">
-      </video>
-      <video controls playsinline preload="none" poster="alarms.jpg" width="720" height="1280" aria-label="Set up different alarms">
-        <source src="alarms.mp4" type="video/mp4">
-      </video>
-    </div>
+    <section class="books">
+      <div class="head">
+        <h2>The whole Bible is inside</h2>
+        <p>Six English translations and nine reading plans, no internet needed. Each book turns gold as you read it.</p>
+      </div>
+      <ul>
+        <li><span style="--h: 74%; --c: #c6cfe2; --r: 100%">Genesis</span></li>
+        <li><span style="--h: 89%; --c: #e4dac8">Exodus</span></li>
+        <li><span class="light" style="--h: 85%; --c: #5c6b93">Leviticus</span></li>
+        <li><span style="--h: 87%; --c: #d9dfec">Numbers</span></li>
+        <li><span style="--h: 95%; --c: #c6cfe2">Deuteronomy</span></li>
+        <li><span style="--h: 84%; --c: #e4dac8">Joshua</span></li>
+        <li><span style="--h: 79%; --c: #b4bfd8">Judges</span></li>
+        <li><span style="--h: 80%; --c: #d9dfec; --r: 100%">Ruth</span></li>
+        <li><span style="--h: 87%; --c: #c6cfe2">1 Samuel</span></li>
+        <li><span class="light" style="--h: 75%; --c: #7584ac">2 Samuel</span></li>
+        <li><span style="--h: 94%; --c: #b4bfd8">1 Kings</span></li>
+        <li><span style="--h: 94%; --c: #d9dfec">2 Kings</span></li>
+        <li><span style="--h: 75%; --c: #8e9bbd">1 Chronicles</span></li>
+        <li><span class="light" style="--h: 87%; --c: #7584ac">2 Chronicles</span></li>
+        <li><span style="--h: 80%; --c: #b4bfd8">Ezra</span></li>
+        <li><span class="light" style="--h: 79%; --c: #5c6b93">Nehemiah</span></li>
+        <li><span style="--h: 84%; --c: #8e9bbd">Esther</span></li>
+        <li><span class="light" style="--h: 95%; --c: #7584ac">Job</span></li>
+        <li><span style="--h: 87%; --c: #e4dac8; --r: 45%">Psalms</span></li>
+        <li><span class="light" style="--h: 85%; --c: #5c6b93; --r: 50%">Proverbs</span></li>
+        <li><span style="--h: 89%; --c: #8e9bbd">Ecclesiastes</span></li>
+        <li><span style="--h: 74%; --c: #c6cfe2">Song of Songs</span></li>
+        <li><span style="--h: 90%; --c: #e4dac8">Isaiah</span></li>
+        <li><span class="light" style="--h: 87%; --c: #5c6b93">Jeremiah</span></li>
+        <li><span style="--h: 90%; --c: #d9dfec">Lamentations</span></li>
+        <li><span style="--h: 74%; --c: #c6cfe2">Ezekiel</span></li>
+        <li><span style="--h: 89%; --c: #e4dac8">Daniel</span></li>
+        <li><span style="--h: 85%; --c: #b4bfd8">Hosea</span></li>
+        <li><span style="--h: 87%; --c: #d9dfec">Joel</span></li>
+        <li><span style="--h: 95%; --c: #c6cfe2">Amos</span></li>
+        <li><span class="light" style="--h: 84%; --c: #7584ac">Obadiah</span></li>
+        <li><span style="--h: 79%; --c: #b4bfd8">Jonah</span></li>
+        <li><span style="--h: 80%; --c: #d9dfec">Micah</span></li>
+        <li><span style="--h: 87%; --c: #8e9bbd">Nahum</span></li>
+        <li><span class="light" style="--h: 75%; --c: #7584ac">Habakkuk</span></li>
+        <li><span style="--h: 94%; --c: #b4bfd8">Zephaniah</span></li>
+        <li><span class="light" style="--h: 94%; --c: #5c6b93">Haggai</span></li>
+        <li><span style="--h: 75%; --c: #8e9bbd">Zechariah</span></li>
+        <li><span class="light" style="--h: 87%; --c: #7584ac">Malachi</span></li>
+        <li><span style="--h: 80%; --c: #e4dac8">Matthew</span></li>
+        <li><span class="light" style="--h: 79%; --c: #5c6b93">Mark</span></li>
+        <li><span style="--h: 84%; --c: #8e9bbd">Luke</span></li>
+        <li><span style="--h: 95%; --c: #c6cfe2; --r: 100%">John</span></li>
+        <li><span style="--h: 87%; --c: #e4dac8">Acts</span></li>
+        <li><span class="light" style="--h: 85%; --c: #5c6b93; --r: 40%">Romans</span></li>
+        <li><span style="--h: 89%; --c: #d9dfec">1 Corinthians</span></li>
+        <li><span style="--h: 74%; --c: #c6cfe2">2 Corinthians</span></li>
+        <li><span style="--h: 90%; --c: #e4dac8">Galatians</span></li>
+        <li><span style="--h: 87%; --c: #b4bfd8">Ephesians</span></li>
+        <li><span style="--h: 90%; --c: #d9dfec; --r: 100%">Philippians</span></li>
+        <li><span style="--h: 74%; --c: #c6cfe2">Colossians</span></li>
+        <li><span class="light" style="--h: 89%; --c: #7584ac">1 Thessalonians</span></li>
+        <li><span style="--h: 85%; --c: #b4bfd8">2 Thessalonians</span></li>
+        <li><span style="--h: 87%; --c: #d9dfec">1 Timothy</span></li>
+        <li><span style="--h: 95%; --c: #8e9bbd">2 Timothy</span></li>
+        <li><span class="light" style="--h: 84%; --c: #7584ac">Titus</span></li>
+        <li><span style="--h: 79%; --c: #b4bfd8">Philemon</span></li>
+        <li><span class="light" style="--h: 80%; --c: #5c6b93">Hebrews</span></li>
+        <li><span style="--h: 87%; --c: #8e9bbd; --r: 100%">James</span></li>
+        <li><span class="light" style="--h: 75%; --c: #7584ac">1 Peter</span></li>
+        <li><span style="--h: 94%; --c: #e4dac8">2 Peter</span></li>
+        <li><span class="light" style="--h: 94%; --c: #5c6b93">1 John</span></li>
+        <li><span style="--h: 75%; --c: #8e9bbd">2 John</span></li>
+        <li><span style="--h: 87%; --c: #c6cfe2">3 John</span></li>
+        <li><span style="--h: 80%; --c: #e4dac8">Jude</span></li>
+        <li><span class="light" style="--h: 79%; --c: #5c6b93">Revelation</span></li>
+      </ul>
+    </section>
 
-    <div class="links">
-      <a class="button quiet" href="support.html">Help and support</a>
-      <a class="button quiet" href="privacy.html">Privacy policy</a>
-    </div>
+    <section class="far">
+      <div>
+        <h2>See how far you've come</h2>
+        <p>Your days in a row, the chapters you've read, the verses you've memorised, and badges along the way.</p>
+      </div>
+      <div class="pair">
+        <div class="phone"><img src="img/progress.webp" width="720" height="1600" loading="lazy" alt="Progress in WakeWord: 29 days in a row, 48 chapters and 7 verses memorised"></div>
+        <div class="phone"><img src="img/memorise.webp" width="720" height="1600" loading="lazy" alt="Memorise in WakeWord: the verse being learned, and the set it comes from"></div>
+      </div>
+    </section>
 
-    <footer>
-      <nav>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </nav>
-      <p>Lamp-light is part of <a href="https://www.nestanalytics.org/">Nest Analytics</a></p>
-    </footer>
+    <section class="films">
+      <h2>Watch it work</h2>
+      <div>
+      <figure>
+        <video controls playsinline preload="none" poster="first-verse.jpg" width="720" height="1280" aria-label="Learn your first verse">
+          <source src="first-verse.mp4" type="video/mp4">
+        </video>
+        <figcaption>Learn your first verse</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="alarms.jpg" width="720" height="1280" aria-label="Set up your alarms">
+          <source src="alarms.mp4" type="video/mp4">
+        </video>
+        <figcaption>Set up your alarms</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="launch.jpg" width="720" height="1280" aria-label="See the whole app">
+          <source src="launch.mp4" type="video/mp4">
+        </video>
+        <figcaption>See the whole app</figcaption>
+      </figure>
+      </div>
+    </section>
   </main>
+
+  <footer class="end">
+    <img class="stars" src="img/stars.svg" loading="lazy" alt="">
+    <img class="night" src="img/night.svg" loading="lazy" alt="">
+    <h2>No account. No ads.<br>No tracking.</h2>
+    <blockquote>Thy word is a lamp unto my feet, and a light unto my path. <cite>Psalm 119:105</cite></blockquote>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.wakeword.app"><img src="img/google-play.png" width="646" height="250" alt="Get it on Google Play"></a>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:info@nestanalytics.org">Contact</a>
+      <span>Lamp-light is part of <a href="https://www.nestanalytics.org/">Nest Analytics</a></span>
+    </nav>
+  </footer>
+
+  <script>
+    // Day one: tap the words to fill the gaps, in order.
+    const day = document.getElementById('try');
+    const gaps = [...day.querySelectorAll('.gap')];
+    const next = () => {
+      const gap = gaps.find((g) => !g.textContent);
+      gaps.forEach((g) => g.classList.toggle('next', g === gap));
+      day.classList.toggle('done', !gap);
+      return gap;
+    };
+    day.querySelectorAll('.chips button').forEach((chip) => {
+      chip.onclick = () => {
+        const gap = next();
+        if (!gap) return;
+        if (chip.textContent === gap.dataset.word) {
+          gap.textContent = gap.dataset.word;
+          chip.disabled = true;
+          next();
+        } else {
+          chip.classList.remove('no');
+          void chip.offsetWidth; // so the shake can start again
+          chip.classList.add('no');
+        }
+      };
+    });
+    next();
+  </script>
 </body>
 </html>
